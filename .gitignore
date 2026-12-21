@@ -1,0 +1,41 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/**/build/
+
+# Android / Local secrets
+local.properties
+*.keystore
+*.jks
+*.p12
+*.pepk
+google-services.json
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Kotlin
+*.class
+*.log
+hs_err_pid*
+
+# Supabase local temp
+supabase/.temp/
+supabase/.branches/
