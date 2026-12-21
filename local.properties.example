@@ -1,0 +1,7 @@
+# Copy this file to local.properties (gitignored) and fill in your Supabase project values.
+# Leave blank to run TIMEFLOW in 100% offline-only mode.
+sdk.dir=/path/to/Android/Sdk
+
+# Supabase (public publishable/anon key ONLY — NEVER put service_role key in the app!)
+SUPABASE_URL=https://YOUR_PROJECT_REF.supabase.co
+SUPABASE_ANON_KEY=YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY
