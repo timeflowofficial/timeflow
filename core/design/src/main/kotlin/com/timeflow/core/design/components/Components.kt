@@ -127,8 +127,8 @@ fun SectionHeader(
 fun SegmentedControl(
     options: List<String>,
     selectedIndex: Int,
-    onSelect: (Int) -> Unit,
     modifier: Modifier = Modifier,
+    onSelect: (Int) -> Unit,
 ) {
     Surface(
         modifier = modifier.fillMaxWidth(),
